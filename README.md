@@ -3,8 +3,9 @@
 2인 1팀 프로젝트 저장소입니다.
 
 - 팀원: b-max-cop, bear-mask
-- 결과물 위치: `site/` 폴더 (이 폴더 안의 파일이 smu.ai.kr에 배포됩니다)
-- 시작 페이지: `site/index.html`
+- 결과물 위치: 저장소 맨 위 (smu.ai.kr은 저장소 맨 위의 index.html을 읽으므로 HTML·`css/`·`js/`를 맨 위에 둡니다)
+- 시작 페이지: `index.html`
+- 기획 문서: `docs/` 폴더
 
 ## 같이 작업하는 법
 
