@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>커뮤니티 | 상명대학교 소프트웨어학과</title>
+  <meta name="description" content="상명대학교 소프트웨어학과 공지사항, 학과소식, 취업·공모·산학 정보, 졸업작품전, 상명공지">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="상명대학교 소프트웨어학과 메인으로">
+        <span class="brand-mark" aria-hidden="true">SMU</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-name">소프트웨어학과</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="sr-only">메뉴 열기</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="about.html">학과안내</a></li>
+          <li><a href="curriculum.html">교육과정</a></li>
+          <li><a href="faculty.html">교수소개</a></li>
+          <li><a href="academic.html">학사안내</a></li>
+          <li><a href="notice.html">커뮤니티</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <p class="page-banner-sub">Community</p>
+      <h1 class="page-banner-title">커뮤니티</h1>
+    </div>
+  </div>
+
+  <main id="main" class="container page-main">
+    <div class="board">
+      <div class="tabs board-tabs" role="tablist" aria-label="게시판 고르기" id="board-tabs">
+        <button class="tab" type="button" role="tab" id="tab-notice" aria-controls="panel-notice" data-hash="notice">공지사항</button>
+        <button class="tab" type="button" role="tab" id="tab-news" aria-controls="panel-news" data-hash="news">학과소식</button>
+        <button class="tab" type="button" role="tab" id="tab-jobs" aria-controls="panel-jobs" data-hash="jobs">취업/공모/산학</button>
+        <button class="tab" type="button" role="tab" id="tab-exhibition" aria-controls="panel-exhibition" data-hash="exhibition">졸업작품전</button>
+        <button class="tab" type="button" role="tab" id="tab-smu" aria-controls="panel-smu" data-hash="smu">상명공지</button>
+      </div>
+
+      <!-- 공지사항 (출처: community/notice.do) -->
+      <section class="tab-panel" id="panel-notice" role="tabpanel" aria-labelledby="tab-notice" tabindex="0">
+        <h2 class="sr-only">공지사항</h2>
+        <ol class="board-list" id="list-notice"></ol>
+      </section>
+
+      <!-- 학과소식 (출처: community/c_notice.do) -->
+      <section class="tab-panel" id="panel-news" role="tabpanel" aria-labelledby="tab-news" tabindex="0" hidden>
+        <h2 class="sr-only">학과소식</h2>
+        <ol class="board-list" id="list-news"></ol>
+      </section>
+
+      <!-- 취업/공모/산학 (출처: community/e_notice.do) -->
+      <section class="tab-panel" id="panel-jobs" role="tabpanel" aria-labelledby="tab-jobs" tabindex="0" hidden>
+        <h2 class="sr-only">취업/공모/산학</h2>
+        <ol class="board-list" id="list-jobs"></ol>
+      </section>
+
+      <!-- 졸업작품전 (출처: graduation/graduation.do, community/c_notice.do) -->
+      <section class="tab-panel" id="panel-exhibition" role="tabpanel" aria-labelledby="tab-exhibition" tabindex="0" hidden>
+        <h2 class="sr-only">졸업작품전</h2>
+        <ol class="exhibition-list" id="list-exhibition"></ol>
+      </section>
+
+      <!-- 상명공지: 글을 옮기지 않고 링크만 둔다 -->
+      <section class="tab-panel" id="panel-smu" role="tabpanel" aria-labelledby="tab-smu" tabindex="0" hidden>
+        <h2 class="sr-only">상명공지</h2>
+        <div class="smu-link-box">
+          <p>상명대학교 전체 공지는 학과 홈페이지의 상명공지 게시판에서 바로 볼 수 있습니다.</p>
+          <a class="hero-link" href="https://software.smu.ac.kr/software/community/sm_notice.do" target="_blank" rel="noopener">
+            상명공지 게시판 열기 <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="https://www.smu.ac.kr/" target="_blank" rel="noopener">상명대학교</a></li>
+        <li><a href="http://admission.smu.ac.kr/" target="_blank" rel="noopener">입학안내</a></li>
+        <li><a href="https://portal.smu.ac.kr/exsignon/sso/sso_index.jsp" target="_blank" rel="noopener">샘물포털</a></li>
+        <li><a href="http://libnt.smuc.ac.kr/" target="_blank" rel="noopener">학술정보관</a></li>
+        <li><a href="http://peerorum.smu.ac.kr/ko/" target="_blank" rel="noopener">피어오름</a></li>
+      </ul>
+      <ul class="footer-policy">
+        <li><a href="https://software.smu.ac.kr/board/policy/privacy.do" target="_blank" rel="noopener">개인정보처리방침</a></li>
+        <li><a href="https://software.smu.ac.kr/board/policy/cctv.do" target="_blank" rel="noopener">영상정보처리기기 운영관리방침</a></li>
+        <li><a href="https://software.smu.ac.kr/board/policy/email.do" target="_blank" rel="noopener">이메일주소무단수집거부</a></li>
+      </ul>
+      <address class="footer-address">
+        <p>홈페이지콘텐츠담당자 : 소프트웨어학과 TEL: 041-550-5356 FAX: 041-550-5552</p>
+        <p>(우 31066) 충남 천안시 동남구 상명대길 31 상명대학교 공과대학교학팀 (한누리관 309호)</p>
+      </address>
+      <p class="footer-copyright">COPYRIGHT BY SANGMYUNG UNIVERSITY. ALL RIGHTS RESERVED.</p>
+      <p class="footer-copy">웹프로그래밍 기말 프로젝트 · 학과 홈페이지(software.smu.ac.kr)의 글 내용을 다시 정리해 만든 학생 작품입니다.</p>
+    </div>
+  </footer>
+
+  <a class="top-button" href="#top" id="top-button">
+    <span aria-hidden="true">↑</span>
+    <span class="top-text">TOP</span>
+  </a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/notice.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>교육과정 | 상명대학교 소프트웨어학과</title>
+  <meta name="description" content="상명대학교 소프트웨어학과 학년별 교육과정">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="상명대학교 소프트웨어학과 메인으로">
+        <span class="brand-mark" aria-hidden="true">SMU</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-name">소프트웨어학과</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="sr-only">메뉴 열기</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="about.html">학과안내</a></li>
+          <li><a href="curriculum.html">교육과정</a></li>
+          <li><a href="faculty.html">교수소개</a></li>
+          <li><a href="academic.html">학사안내</a></li>
+          <li><a href="notice.html">커뮤니티</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <p class="page-banner-sub">Curriculum</p>
+      <h1 class="page-banner-title">교육과정</h1>
+    </div>
+  </div>
+
+  <main id="main" class="container page-main">
+    <!-- 교육과정 (출처: admission/curriculum.do, 2026학년도) -->
+    <section class="content-section" id="curriculum" aria-labelledby="curriculum-title">
+      <h2 class="section-title" id="curriculum-title">학년별 교육과정</h2>
+      <p class="section-lead">2026학년도 교육과정입니다. 학년을 고르면 그 학년 과목과 학점 합계를 보여 줍니다.</p>
+
+      <div class="tabs" role="tablist" aria-label="학년 고르기" id="grade-tabs"></div>
+      <div id="grade-panels"></div>
+
+      <p class="legend">
+        <span class="type-badge type-전선">전선</span> 전공선택
+        <span class="type-badge type-전심">전심</span> 전공심화
+        <span class="type-badge type-공과대학">공과대학</span> 단과대 공통 과목
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="https://www.smu.ac.kr/" target="_blank" rel="noopener">상명대학교</a></li>
+        <li><a href="http://admission.smu.ac.kr/" target="_blank" rel="noopener">입학안내</a></li>
+        <li><a href="https://portal.smu.ac.kr/exsignon/sso/sso_index.jsp" target="_blank" rel="noopener">샘물포털</a></li>
+        <li><a href="http://libnt.smuc.ac.kr/" target="_blank" rel="noopener">학술정보관</a></li>
+        <li><a href="http://peerorum.smu.ac.kr/ko/" target="_blank" rel="noopener">피어오름</a></li>
+      </ul>
+      <ul class="footer-policy">
+        <li><a href="https://software.smu.ac.kr/board/policy/privacy.do" target="_blank" rel="noopener">개인정보처리방침</a></li>
+        <li><a href="https://software.smu.ac.kr/board/policy/cctv.do" target="_blank" rel="noopener">영상정보처리기기 운영관리방침</a></li>
+        <li><a href="https://software.smu.ac.kr/board/policy/email.do" target="_blank" rel="noopener">이메일주소무단수집거부</a></li>
+      </ul>
+      <address class="footer-address">
+        <p>홈페이지콘텐츠담당자 : 소프트웨어학과 TEL: 041-550-5356 FAX: 041-550-5552</p>
+        <p>(우 31066) 충남 천안시 동남구 상명대길 31 상명대학교 공과대학교학팀 (한누리관 309호)</p>
+      </address>
+      <p class="footer-copyright">COPYRIGHT BY SANGMYUNG UNIVERSITY. ALL RIGHTS RESERVED.</p>
+      <p class="footer-copy">웹프로그래밍 기말 프로젝트 · 학과 홈페이지(software.smu.ac.kr)의 글 내용을 다시 정리해 만든 학생 작품입니다.</p>
+    </div>
+  </footer>
+
+  <a class="top-button" href="#top" id="top-button">
+    <span aria-hidden="true">↑</span>
+    <span class="top-text">TOP</span>
+  </a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/curriculum.js"></script>
+</body>
+</html>
