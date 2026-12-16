@@ -42,6 +42,15 @@ function setupTopButton() {
   }
   window.addEventListener("scroll", update, { passive: true });
   update();
+
+  // 머리글(#top)은 화면 위에 붙어 있어서(sticky) 브라우저가 "이미 보인다"고 여기고
+  // 움직이지 않는 페이지가 있다. 그래서 눌렀을 때 직접 맨 위(0)로 올린다.
+  topButton.addEventListener("click", function (e) {
+    e.preventDefault();
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    // 주소 끝(#news 등)은 그대로 둔다. 커뮤니티 쪽은 그 값으로 고른 탭을 기억한다.
+  });
 }
 
 // ---------- 3. 공지 마감 표시 ----------
